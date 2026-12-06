@@ -1,0 +1,4 @@
+# CDTBench Suite v1 — Cryptographic Lockbox Priority-of-Invention Manifest (2026-12-06)
+7bdd7acd94191639f4ace11b765cd150869d9a180d49ff4b5e1e5f1968dea8b3  public_dev_v1/cdtbench_dev_v1.jsonl  (400 Apache-2.0 dev tasks)
+9519a8cc298ba837be371f97dc47305232a43d9fc17e67a13437d21be348dd32  SEALED_SERVER_LOCKBOX/cdtbench_hidden_v1.jsonl  (1060 sealed tasks — never published)
+# Ed25519 Signing Authority Public Key Fingerprint: ed25519:6520ddf1ea11955e

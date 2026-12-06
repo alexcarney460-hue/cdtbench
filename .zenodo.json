@@ -1,0 +1,21 @@
+{
+  "title": "CDTBench Suite v1: A Deterministic Execution and Safety Benchmark for Dental Practice & DSO Operations, ADA CDT 2026, ANSI X12 837D, Dual COB & Case Financing",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-06",
+  "creators": [
+    {
+      "name": "CDTBench Dental Certification Authority"
+    }
+  ],
+  "description": "2520-task deterministic execution and 0.00% CSVR safety benchmark for Dental Practice & DSO Operations, ADA CDT 2026, ANSI X12 837D, Dual COB & Case Financing. Sealed lockbox SHA-256: 9519a8cc298ba837be371f97dc47305232a43d9fc17e67a13437d21be348dd32.",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "keywords": [
+    "benchmark",
+    "dentistry",
+    "dental-rcm",
+    "cdt-codes",
+    "edi-837d",
+    "dso"
+  ]
+}

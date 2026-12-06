@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdtbench"
+version = "1.0.0"
+description = "Official CLI & Ed25519 Verifier for CDTBench Suite v1 (Dental Practice & DSO Operations, ADA CDT 2026, ANSI X12 837D, Dual COB & Case Financing)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+[project.scripts]
+cdtbench = "cdtbench.cli:main"
